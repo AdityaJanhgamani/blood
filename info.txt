@@ -1,0 +1,9 @@
+/blood-app
+   |-- app.py  (Flask backend)
+   |-- templates/
+          |-- index.html
+          |-- search.html
+          |-- register.html
+   |-- static/
+          |-- style.css
+   |-- database.db (SQLite)

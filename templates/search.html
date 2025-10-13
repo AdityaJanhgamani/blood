@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html>
+<head><title>Search Blood</title></head>
+<body>
+  <h2>Search Blood Availability</h2>
+  <form method="POST">
+    Required Blood Group: <input type="text" name="blood"><br>
+    <button type="submit">Search</button>
+  </form>
+
+  <h3>Results:</h3>
+  {% for donor in donors %}
+     <p>{{ donor[1] }} | {{ donor[2] }} | {{ donor[3] }} | {{ donor[4] }}</p>
+  {% endfor %}
+</body>
+</html>
